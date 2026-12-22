@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FEXXY SCRIPTS</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#080711;color:white;
+ font-family:Arial,sans-serif;
+ min-height:100vh;text-align:center;
+}
+nav{padding:25px;font-weight:bold;color:#a879ff}
+main{max-width:750px;margin:100px auto;padding:20px}
+h1{font-size:55px;color:#a879ff;text-shadow:0 0 25px #8b5cf6}
+p{color:#aaa}
+.btn{
+ display:inline-block;padding:15px 28px;margin:12px;
+ border:0;border-radius:8px;
+ background:#8055ee;color:white;
+ text-decoration:none;font-weight:bold;cursor:pointer;
+}
+.btn:hover{background:#a879ff}
+.card{
+ margin-top:60px;padding:25px;
+ background:#12101e;border:1px solid #493477;
+ border-radius:12px;text-align:left;
+}
+pre{
+ background:#080711;padding:20px;
+ border-radius:8px;color:#c6a5ff;
+ overflow-x:auto;white-space:pre-wrap;
+ word-break:break-word;
+}
+footer{margin-top:80px;color:#555;font-size:12px}
+</style>
+</head>
+<body>
+
+<nav>FEXXY SCRIPTS</nav>
+
+<main>
+<h1>FEXXY SCRIPTS</h1>
+<p>Welcome to the official Fexxy Scripts website!</p>
+<p>Join our Discord community or explore our script.</p>
+
+<a class="btn"
+href="https://discord.gg/s7zrKrSDuU"
+target="_blank" rel="noopener noreferrer">
+JOIN DISCORD
+</a>
+
+<a class="btn" href="#script">GET SCRIPT</a>
+
+<div class="card" id="script">
+<h2>📜 GET SCRIPT</h2>
+<p>Copy the script below:</p>
+
+<pre id="scriptText">loadstring(game:HttpGet("https://raw.githubusercontent.com/flx5y/FRUITSPWANER/refs/heads/main/Bloxfruit"))()</pre>
+
+<button class="btn" onclick="copyScript()">COPY SCRIPT</button>
+<span id="status"></span>
+</div>
+</main>
+
+<footer>© 2026 FEXXY SCRIPTS | All Rights Reserved</footer>
+
+<script>
+function copyScript(){
+ const script = document.getElementById("scriptText").innerText;
+ navigator.clipboard.writeText(script).then(()=>{
+  document.getElementById("status").innerText=" ✓ COPIED!";
+ }).catch(()=>{
+  document.getElementById("status").innerText=" Copy unavailable";
+ });
+}
+</script>
+
+</body>
+</html>
